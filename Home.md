@@ -23,4 +23,9 @@ Open-retrievals致力于文本向量与重排，赋能信息检索(Information r
 - BCE
 - alime-reranker-large-zh
 
+## open-retrievals设计
+embedding模型对于接收到的输入，encode函数转化为对应的文本向量。reranking接收到的文本对，compute_score函数输出对应文本对的排序分数；colbert这种既能用于embedding又能用于reranking的则兼有.
+- embedding: forward + encode
+- reranking: forward + compute_score
+
 
